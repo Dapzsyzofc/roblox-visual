@@ -9,16 +9,16 @@ Butuh Git dan Claude Code. Ganti `USERNAME` dengan username GitHub pemilik repo.
 macOS / Linux / Git Bash:
 
 ```bash
-git clone https://github.com/USERNAME/roblox-realistic-studio.git
-cd roblox-realistic-studio
+git clone https://github.com/Dapzsyzofc/roblox-visual.git
+cd roblox-visual
 bash install.sh
 ```
 
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/USERNAME/roblox-realistic-studio.git
-cd roblox-realistic-studio
+git clone https://github.com/Dapzsyzofc/roblox-visual.git
+cd roblox-visual
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
@@ -26,7 +26,7 @@ Untuk satu proyek saja: `bash install.sh --project /path/proyek` atau tambahkan 
 
 ## Pakai
 
-Jalankan `claude`, lalu ketik `/roblox-realistic-studio` atau langsung minta, misalnya: "Buat ultimate skill domain jam kuno, 8 detik, aman untuk HP." Jika skill belum muncul, mulai ulang Claude Code.
+Jalankan `claude`, lalu ketik `/roblox-visuak` atau langsung minta, misalnya: "Buat ultimate skill domain jam kuno, 8 detik, aman untuk HP." Jika skill belum muncul, mulai ulang Claude Code.
 
 ## Update
 
@@ -37,7 +37,7 @@ bash install.sh
 
 ## Uninstall
 
-Hapus folder `~/.claude/skills/roblox-realistic-studio`.
+Hapus folder `~/.claude/skills/roblox-visual`.
 
 ## Status
 
